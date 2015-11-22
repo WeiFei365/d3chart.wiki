@@ -1,6 +1,6 @@
 **Welcome to the d3chart wiki!**
 
 
-[**Changelog**](#changelog)
+[**Changelog**](changelog)
 
-[**Roadmap**](#roadmap)
+[**Roadmap**](roadmap)
