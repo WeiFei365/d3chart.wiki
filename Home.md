@@ -1,3 +1,6 @@
 **Welcome to the d3chart wiki!**
 
-[**Futures**](#futures)
+
+[**Changelog**](#changelog)
+
+[**Roadmap**](#roadmap)
